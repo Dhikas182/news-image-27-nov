@@ -1,0 +1,1 @@
+# news-image-27-nov
